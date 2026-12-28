@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متجر النجم ⭐ | تسجيل الدخول</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <main class="container">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+        </svg>
+      </div>
+      <div class="brand-name">متجر النجم</div>
+    </div>
+
+    <section id="loginView" class="view active">
+      <h1>تسجيل الدخول</h1>
+      <p class="subtitle">أهلاً بك مجدداً في متجر النجم</p>
+
+      <div id="loginAlert" class="alert" role="alert"></div>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">البريد الإلكتروني</label>
+          <input type="email" id="loginEmail" placeholder="example@email.com" required autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">كلمة المرور</label>
+          <div class="input-wrapper">
+            <input type="password" id="loginPassword" class="password-input" placeholder="أدخل كلمة المرور" required autocomplete="current-password" />
+            <button type="button" class="toggle-password" data-target="loginPassword" aria-label="إظهار أو إخفاء كلمة المرور">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" id="loginBtn" class="btn-primary">
+          <span class="spinner"></span>
+          <span class="btn-text">تسجيل الدخول</span>
+        </button>
+      </form>
+
+      <p class="switch-text">
+        ليس لديك حساب؟
+        <button type="button" class="switch-link" id="goToSignup">إنشاء حساب جديد</button>
+      </p>
+    </section>
+
+    <section id="signupView" class="view">
+      <h1>إنشاء حساب جديد</h1>
+      <p class="subtitle">انضم إلى عملاء متجر النجم المميزين</p>
+
+      <div id="signupAlert" class="alert" role="alert"></div>
+
+      <form id="signupForm" novalidate>
+        <div class="form-group">
+          <label for="signupName">الاسم الكامل</label>
+          <input type="text" id="signupName" placeholder="أدخل اسمك الكامل" required autocomplete="name" />
+        </div>
+
+        <div class="form-group">
+          <label for="signupEmail">البريد الإلكتروني</label>
+          <input type="email" id="signupEmail" placeholder="example@email.com" required autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <label for="signupPhone">رقم الهاتف</label>
+          <input type="tel" id="signupPhone" placeholder="01xxxxxxxxx" required autocomplete="tel" />
+        </div>
+
+        <div class="form-group">
+          <label for="signupPassword">كلمة المرور</label>
+          <div class="input-wrapper">
+            <input type="password" id="signupPassword" class="password-input" placeholder="6 أحرف على الأقل" required autocomplete="new-password" />
+            <button type="button" class="toggle-password" data-target="signupPassword" aria-label="إظهار أو إخفاء كلمة المرور">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="signupConfirmPassword">تأكيد كلمة المرور</label>
+          <div class="input-wrapper">
+            <input type="password" id="signupConfirmPassword" class="password-input" placeholder="أعد إدخال كلمة المرور" required autocomplete="new-password" />
+            <button type="button" class="toggle-password" data-target="signupConfirmPassword" aria-label="إظهار أو إخفاء تأكيد كلمة المرور">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" id="signupBtn" class="btn-primary">
+          <span class="spinner"></span>
+          <span class="btn-text">إنشاء حساب</span>
+        </button>
+      </form>
+
+      <p class="switch-text">
+        لديك حساب بالفعل؟
+        <button type="button" class="switch-link" id="goToLogin">العودة لتسجيل الدخول</button>
+      </p>
+    </section>
+
+    <section id="welcomeView" class="view">
+      <div class="welcome-box">
+        <span class="welcome-badge">⭐ عضو متجر النجم</span>
+        <h1>مرحباً بك، <span id="welcomeUserName" class="welcome-name"></span></h1>
+        <p class="subtitle">تم تسجيل دخولك بنجاح إلى حسابك.</p>
+
+        <div class="user-meta">
+          <div>البريد الإلكتروني: <strong id="welcomeUserEmail"></strong></div>
+          <div>معرّف الحساب: <strong id="welcomeUserId"></strong></div>
+        </div>
+
+        <button type="button" id="logoutBtn" class="btn-outline">تسجيل الخروج</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
